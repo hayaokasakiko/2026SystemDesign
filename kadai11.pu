@@ -1,0 +1,21 @@
+@startuml
+left to right direction
+package system{
+    usecase "検索" as f1
+    usecase "貸出" as f2
+     usecase "課題提出" as f3
+    usecase "動画視聴" as f4
+    usecase "登録" as f5
+    usecase "削除" as f6
+    usecase "課題返却" as f7
+    usecase "成績・時間割確認" as f8
+}
+:学生: --> f1
+:学生: --> f2
+:学生: --> f3
+:学生: --> f4
+:職員: --> f5
+:職員: --> f6
+:職員: --> f7
+:職員: --> f8
+@enduml
