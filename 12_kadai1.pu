@@ -1,0 +1,10 @@
+@startuml
+actor Client
+participant WebApp as "Server"
+participant AuthServer as "Database"
+
+Client -> WebApp: データ要求
+Client <- WebApp: データ
+WebApp -> AuthServer : 問い合わせ
+WebApp <- AuthServer: 結果
+@enduml

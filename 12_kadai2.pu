@@ -1,0 +1,16 @@
+@startuml
+participant Main
+
+Main -> calculate: データを計算
+activate calculate
+
+calculate -> getInput: 入力
+activate getInput
+
+getInput -> calculate: 入力データ
+deactivate getInput
+
+calculate -> Main: 結果
+deactivate calculate
+
+@enduml
